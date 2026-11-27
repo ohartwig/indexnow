@@ -2,6 +2,13 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.0.31](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/compare/v1.0.30...v1.0.31) (2026-11-27)
+
+### :repeat: Chores
+
+* **deps:** update dependency nyholm/psr7 to ^1.8.3 ([6671732](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/commit/66717323acdd0161da294966b741cc08c5942108))
+* **deps:** update lefthook hook images ([9cdb335](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/commit/9cdb335885663d63327ed69d029cc3e28c3b3c31))
+
 ## [1.0.30](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/compare/v1.0.29...v1.0.30) (2026-11-20)
 
 ### :repeat: Chores
