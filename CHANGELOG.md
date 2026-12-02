@@ -2,6 +2,12 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.0.33](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/compare/v1.0.32...v1.0.33) (2026-12-02)
+
+### :repeat: Chores
+
+* **deps:** update dependency infection/infection to ^0.35.15 ([6062a35](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/commit/6062a35c9620feae2159cc64f7f046350eebadb4))
+
 ## [1.0.32](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/compare/v1.0.31...v1.0.32) (2026-11-30)
 
 ### :repeat: Chores
