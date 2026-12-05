@@ -2,6 +2,12 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.0.34](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/compare/v1.0.33...v1.0.34) (2026-12-05)
+
+### :repeat: Chores
+
+* **deps:** update dependency phpstan/phpstan to ^2.4.0 ([ad84f29](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/commit/ad84f29853b7dcc558358c0b226ea219002b826e))
+
 ## [1.0.33](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/compare/v1.0.32...v1.0.33) (2026-12-02)
 
 ### :repeat: Chores
