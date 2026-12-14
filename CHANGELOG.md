@@ -2,6 +2,15 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.0.35](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/compare/v1.0.34...v1.0.35) (2026-12-14)
+
+### :repeat: Chores
+
+* **deps:** update dependency infection/infection to ^0.35.16 ([6e57560](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/commit/6e5756004cd915ab7f2757a55cb375ef0093ed13))
+* **deps:** update lefthook hook images ([04bbc76](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/commit/04bbc76640beaa677e8edf9165c0c9e78aae8d91))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.4.77-8.5 ([c917b37](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/commit/c917b37f9076a9c3b628c1720e7987d6189e8336))
+* **deps:** update lefthook hook images ([9e420b8](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/commit/9e420b85331fbdbc98fd588e04d4aed37369a17b))
+
 ## [1.0.34](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/compare/v1.0.33...v1.0.34) (2026-12-05)
 
 ### :repeat: Chores
