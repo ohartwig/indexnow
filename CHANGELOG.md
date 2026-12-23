@@ -2,6 +2,18 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.0.36](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/compare/v1.0.35...v1.0.36) (2026-12-23)
+
+### :repeat: Continuous Integrations
+
+* GitHub token for the mirror from OpenBao ([caafcdd](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/commit/caafcdd5ea3774866e20558060dcea45c60d3411))
+
+### :repeat: Chores
+
+* **deps:** update dependency phpstan/phpstan to ^2.4.1 ([423e1ae](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/commit/423e1ae5e40742e1f58fabe713fb027cc04dfe69))
+* **deps:** update lefthook hook images ([888f125](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/commit/888f12515d42fb8523435e919e59b840b9354d05))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.4.143-8.5 ([d94bd19](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/commit/d94bd195adc8b0223931700eae11e9f7517ac4bc))
+
 ## [1.0.35](https://git.ole-hartwig.eu/ai-ready-platform/platform/indexnow/compare/v1.0.34...v1.0.35) (2026-12-14)
 
 ### :repeat: Chores
